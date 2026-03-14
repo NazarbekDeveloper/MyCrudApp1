@@ -1,5 +1,6 @@
 ﻿using MyCrudApp.Application.Interfaces;
 using MyCrudApp.Domain.Entities;
+
 namespace MyCrudApp.UI.Menu
 {
     public class MainMenu

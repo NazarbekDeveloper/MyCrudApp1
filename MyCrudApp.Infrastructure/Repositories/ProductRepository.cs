@@ -1,11 +1,6 @@
 ﻿using MyCrudApp.Domain.Entities;
 using MyCrudApp.Infrastructure.Data;
 using Dapper;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using MyCrudApp.Application.Interfaes;
 
 namespace MyCrudApp.Infrastructure.Repositories

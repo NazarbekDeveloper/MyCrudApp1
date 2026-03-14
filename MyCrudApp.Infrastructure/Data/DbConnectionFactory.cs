@@ -1,4 +1,5 @@
 ﻿using Microsoft.Data.SqlClient;
+
 namespace MyCrudApp.Infrastructure.Data
 {
     public class DbConnectionFactory
